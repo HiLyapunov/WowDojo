@@ -45,7 +45,7 @@ image_name = api(kernel, "QueryFullProcessImageNameW", wt.BOOL, wt.HANDLE, wt.DW
 close = api(kernel, "CloseHandle", wt.BOOL, wt.HANDLE)
 key_state = api(user, "GetAsyncKeyState", c.c_short, c.c_int)
 send_input = api(user, "SendInput", wt.UINT, wt.UINT, c.POINTER(Input), c.c_int)
-CLIENT = os.path.normcase(r"D:\battlenet\World of Warcraft\_forever_\Wow.exe")
+CLIENT = os.path.normcase(os.environ.get("WOWDOJO_CLIENT", r"D:\battlenet\World of Warcraft\_forever_\Wow.exe"))
 SCANS = {"W": 0x11, "A": 0x1e, "S": 0x1f, "D": 0x20}
 
 

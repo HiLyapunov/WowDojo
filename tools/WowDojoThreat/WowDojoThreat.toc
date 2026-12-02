@@ -1,0 +1,4 @@
+## Interface: 16001
+## Title: WowDojo Threat
+## Notes: Visible threat signal for the local mage runtime.
+Threat.lua
