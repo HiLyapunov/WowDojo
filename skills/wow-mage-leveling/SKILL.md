@@ -43,3 +43,5 @@ description: 操控魔兽世界法师做任务升级时使用，涵盖第三人�
 
 做任务前或沿已确认安全的路段赶路时，从项目根目录运行 node tools/questie-lookup.mjs Quest 任务ID。查物品任务时沿 Item 物品ID、Object 采集物ID 或 NPC 记录继续查，Object 的字段 4 按区域列出候选坐标。菌类孢子的链为 Quest 848 → Item 5012 → Object 3640。到点后用游戏画面确认刷新，以任务计数验证拾取。数据库快照来自本机 Forever 版 QuestieDB。
 甜水绿洲外围实测：14级妮饼饼在满血、有霜甲的情况下用3键击杀13级快步斑马，获得96经验，结束时生命约41%。贴身持续读条损血很高。下一次单怪练习先把怪放在角色正前方，预留一侧空地；贴身按R后查看定身和距离，立刻横移拉开，再转向读条。若第二只怪已加入，立即中止输出，冰环后沿已看过的空地撤离，直到战斗标记消失。此次未验证冰环撤离成功。
+
+Range and timing drill: LibStub("LibRangeCheck-3.0"):GetRange("target") returned 35–40 and 45–100 yards on a neutral zhevra outside combat. Movement by the target affects the result. Batch movement, guaranteed stop and one observation. One 1.7 s movement batch took 2.125 s at the tool boundary. Measure observation-to-next-input separately. During combat, prepare the retreat direction before pulling, pair Frost Nova with immediate movement and reassess before resuming casts. Combat range availability and escape latency still need measurement.
