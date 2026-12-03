@@ -15,6 +15,7 @@ WowDojo collects supervised movement and combat drills for a low-level mage in W
 | [WowDojoThreat](tools/WowDojoThreat/) | Forever addon reporting combat, multiple attackers and nearby hostiles |
 | [Windows input](tools/wow-input/server.py) and [running turn](skills/wow-mage-leveling/scripts/run_bend.py) | Foreground-client gestures and a short autorun drill |
 | [Questie lookup](tools/questie-lookup.mjs) | Optional offline lookup with Node.js and a local database snapshot |
+| [Fishing](tools/fishing-audio/README.md) | Process audio splash detection and repeated cast/reel input |
 
 ## Run a decision check
 

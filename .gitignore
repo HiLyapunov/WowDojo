@@ -2,3 +2,5 @@ outputs/
 __pycache__/
 *.log
 .env
+tools/fishing-audio/capture.exe
+tools/fishing-audio/capture.obj
